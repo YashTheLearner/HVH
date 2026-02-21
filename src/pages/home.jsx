@@ -9,7 +9,7 @@ import TestimonialSlider from "../components/testimonialSlider";
 
 export default function Home() {
     return (
-      <>
+      <> 
         <Carousel />
         <StripBar />
         <HelmetCategories />
