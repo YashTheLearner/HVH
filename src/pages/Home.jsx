@@ -222,7 +222,7 @@ export default function Home() {
 
                     <p className="mx-auto mt-6 max-w-2xl text-gray-300">
                         We're always looking for talented engineers, researchers, and
-                        passionate individuals to join our team.
+                        passionate individuals to join our team..
                     </p>
 
 
